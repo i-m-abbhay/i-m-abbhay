@@ -167,9 +167,11 @@
 <rect x="740.5" y="164" width="44" height="22" rx="3" fill="#ffb000" opacity="0.38"/>
 <text x="762.5" y="180" text-anchor="middle" class="led">41</text>
 <rect x="740.5" y="194" width="44" height="22" rx="3" fill="#ffb000" opacity="0.15"/>
-<text x="762.5" y="210" text-anchor="middle" class="led today">4</text>
+<text x="762.5" y="210" text-anchor="middle" class="led">4</text>
+<rect x="740.5" y="224" width="44" height="22" rx="3" fill="#ffb000" opacity="0.16"/>
+<text x="762.5" y="240" text-anchor="middle" class="led today">7</text>
 <line x1="22" y1="338" x2="808" y2="338" stroke="#2a2a2a"/>
-<text x="40" y="364" class="led">LAST 12 WEEKS: 658 trains · 直近12週: 658本</text>
-<text x="40" y="388" class="led" style="fill:#a8740a">THIS YEAR: 1161 · BUSIEST: Dec 09 (87) · 最多: 12月9日</text>
+<text x="40" y="364" class="led">LAST 12 WEEKS: 665 trains · 直近12週: 665本</text>
+<text x="40" y="388" class="led" style="fill:#a8740a">THIS YEAR: 1168 · BUSIEST: Dec 09 (87) · 最多: 12月9日</text>
 <rect x="22" y="22" width="786" height="380" rx="6" fill="url(#dots)" opacity=".45"/>
 </svg>
